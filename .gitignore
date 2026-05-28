@@ -1,0 +1,4 @@
+.env
+CSP
+documents
+chroma_db
